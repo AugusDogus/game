@@ -1,6 +1,6 @@
 # @game
 
-A TypeScript game engine for building fast-paced multiplayer games. Built with a focus on netcode, supporting server-authoritative architecture with client-side prediction, server reconciliation, entity interpolation, and lag compensation.
+A TypeScript engine for real-time multiplayer games, focused on netcode: server-authoritative state with client-side prediction, server reconciliation, entity interpolation, and lag compensation.
 
 ## Packages
 
@@ -24,13 +24,13 @@ The renderer flips Y when drawing to the canvas (which uses Y-down), so game log
 ## Features
 
 - **Server-authoritative architecture** - Server is the source of truth, preventing cheating
-- **Client-side prediction** - Local player movement feels instant
+- **Client-side prediction** - The local player moves without waiting for the server
 - **Server reconciliation** - Corrects mispredictions without visible snapping
-- **Entity interpolation** - Other players render smoothly between snapshots
+- **Entity interpolation** - Other players are drawn between received snapshots
 - **Lag compensation** - Server rewinds time to validate hits fairly
 - **Input helpers** - Keyboard, mouse/touch, and gamepad abstractions
 - **Game-agnostic** - Works with any game type (platformer, top-down, 3D, etc.)
-- **TypeScript-first** - Full type safety with generics for your world/input types
+- **Typed** - Generics for your world and input types
 
 ## Examples
 
